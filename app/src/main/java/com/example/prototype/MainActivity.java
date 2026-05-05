@@ -73,7 +73,7 @@ public class MainActivity extends AppCompatActivity {
         LinearLayoutManager layoutManager = new LinearLayoutManager(this);
         recyclerView.setLayoutManager(layoutManager);
 
-        // 2번 요청: 무한 스크롤 로직 (단순 반복이 아닌 실제 리스트에서 가져오기)
+        //무한 스크롤 로직(리스트에서 가져오기)
         recyclerView.addOnScrollListener(new RecyclerView.OnScrollListener() {
             @Override
             public void onScrolled(@NonNull RecyclerView recyclerView, int dx, int dy) {

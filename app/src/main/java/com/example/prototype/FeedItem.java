@@ -2,19 +2,17 @@ package com.example.prototype;
 
 public class FeedItem {
     private int id;
-    private String title;      // getTitle()과 매칭
-    private String gameName;   // getGameName()과 매칭
-    private String timeAgo;    // getTimeAgo()과 매칭
-    private String category;   // getCategory()과 매칭 (이미지에서 tag 대신 category 사용 중)
-    private String source;     // getSource()과 매칭
-    private int likeCount;
+    private String title;
+    private String gameName;
+    private String timeAgo;
+    private String category;
+    private String source;
 
     public FeedItem(int id, String gameName, String timeAgo, String title, int likeCount, String source, String category) {
         this.id = id;
         this.gameName = gameName;
         this.timeAgo = timeAgo;
         this.title = title;
-        this.likeCount = likeCount;
         this.source = source;
         this.category = category;
     }
@@ -25,5 +23,4 @@ public class FeedItem {
     public String getTimeAgo() { return timeAgo; }
     public String getCategory() { return category; }
     public String getSource() { return source; }
-    public int getLikeCount() { return likeCount; }
 }
